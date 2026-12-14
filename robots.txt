@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/talvora-crm-creator-agency-management-software-php-script/sitemap.xml
